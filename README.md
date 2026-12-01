@@ -5,6 +5,7 @@
  * **Personal usage only**, thus no issue reports/pull requests.
  * **Code is pure jank** and **I prefer no one use it at all**, unless otherwise noted. Again, due to point 1.
  * Having to deal with tech support. I rather just code. Again, points 1 and 2.
+ * No social media. Point 3.
 
 ## Why public domain?
 
